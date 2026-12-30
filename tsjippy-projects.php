@@ -7,8 +7,8 @@ namespace TSJIPPY\PROJECTS;
  * Description:          This plugin adds a custom post type 'projects' .
  * Version:              10.7.8
  * Author:               Ewald Harmsen
- * AuthorURI:            harmseninnigeria.nl
- * Requires at least:    6.3
+ * AuthorURI:            harmsenopmissie.nl
+ * Requires at least:    7.0
  * Requires PHP:         8.3
  * Plugin URI:           https://github.com/Tsjippy/
  * Tested:               7.2
